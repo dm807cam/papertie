@@ -6,19 +6,12 @@ Papertie is a Mac app for notes that become books. Notes, quotes, questions and 
 on one board. Coloured threads tie the ones that belong together. Beside the board is a writer:
 drag a card onto the page and it becomes part of a book that remembers which note it came from.
 
-**[Download the latest version](https://github.com/dm807cam/papertie/releases/latest/download/Papertie.dmg)** ·
-[papertie.app](https://papertie.app) · [All releases](https://github.com/dm807cam/papertie/releases)
+**Coming soon.** · [papertie.app](https://papertie.app)
 
 ## Requirements
 
 - macOS 26 or later
 - A Mac with Apple silicon
-
-## First run
-
-1. Open `Papertie.dmg` and drag Papertie into your Applications folder.
-2. Open Papertie. It starts with a new, empty board.
-3. Press ⌘N for the first note, and ⇧⌘N for the first book.
 
 ## Where your data lives
 
