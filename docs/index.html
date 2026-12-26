@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papertie: a lifetime of notes on one endless board</title>
+<meta name="description" content="A Mac app for notes that become books. Collect notes, quotes and photos on one board, tie them with coloured threads, and write from them.">
+<link rel="canonical" href="https://papertie.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://papertie.app/">
+<meta property="og:title" content="Papertie: a lifetime of notes on one endless board">
+<meta property="og:description" content="A Mac app for notes that become books. Collect notes, quotes and photos on one board, tie them with coloured threads, and write from them.">
+<meta property="og:image" content="https://papertie.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Note cards on a dotted board, joined by a crimson thread, under the words: A lifetime of notes on one endless board.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="preload" href="fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<div class="pt" style="--tie-base: #C2334D; --accent: #0A7AFF; position: relative; min-height: 100vh; overflow-x: clip; background-color: var(--desk); background-image: radial-gradient(var(--dot) 1px, transparent 1.2px); background-size: 24px 24px; color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-size: 15px; line-height: 22px; -webkit-font-smoothing: antialiased">
+
+<a class="skip" href="#main">Skip to the content</a>
+
+<!-- navigation: a glass bar that stays, with the page's progress as a thread -->
+<div style="position: sticky; top: 0; height: 0; z-index: 40">
+<nav class="glass" aria-label="Papertie" style="position: relative; display: flex; align-items: center; gap: 6px; width: calc(100% - 32px); max-width: 1160px; height: 52px; margin: 0 auto; top: 12px; padding: 0 8px 0 12px; border-radius: 26px">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; margin-right: auto; color: var(--ink); text-decoration: none">
+<span aria-hidden="true" style="display: block; flex: none; width: 30px; height: 30px; border-radius: 8px; background: #F3F0EA; box-shadow: inset 0 0 0 .5px rgba(0,0,0,.1), 0 2px 6px rgba(0,0,0,.08)"><svg width="30" height="30" viewBox="0 0 128 128" fill="none"><rect x="22" y="28" width="50" height="62" rx="10" fill="#fff"></rect><rect x="56" y="40" width="50" height="62" rx="10" fill="#fff" stroke="rgba(0,0,0,.08)" stroke-width="2"></rect><path d="M42 50 C58 50 66 84 86 84" stroke-width="8" stroke-linecap="round" style="stroke: var(--tie)"></path></svg></span>
+<span class="serif" style="font-size: 19px; line-height: 24px; font-weight: 500">Papertie</span>
+</a>
+<div class="navlinks" style="display: flex; gap: 2px">
+<a class="nl" href="#board">The board</a>
+<a class="nl" href="#book">The book</a>
+<a class="nl" href="#why">Why</a>
+</div>
+<a class="primary" href="https://github.com/dm807cam/papertie/releases/latest/download/Papertie.dmg" style="height: 36px; padding: 0 16px; border-radius: 18px; font-size: 13px">Download</a>
+<span aria-hidden="true" style="position: absolute; left: 28px; right: 28px; bottom: -1px; height: 2px; pointer-events: none; opacity: clamp(0, calc(var(--page-p) * 60), 1)"><span style="position: absolute; left: 0; top: 0; width: calc(var(--page-p) * 100%); height: 1.6px; border-radius: 1px; background: var(--tie)"><span style="position: absolute; right: -3px; top: -2.2px; width: 6px; height: 6px; border-radius: 50%; background: var(--tie)"></span></span></span>
+</nav>
+</div>
+
+<main id="main" tabindex="-1">
+<!-- hero -->
+<header id="top" class="hero exit" style="position: relative; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; max-width: 1040px; margin: 0 auto; padding: clamp(92px, 14vh, 132px) 24px 36px; text-align: center; opacity: calc(1 - var(--hs) * 1.7); transform: translate3d(0, calc(var(--hs) * -46px), 0)">
+<p class="lab in" style="--dl: .05s">For Mac</p>
+<h1 class="serif in" style="--dl: .12s; margin: 18px 0 0; font-size: clamp(40px, min(5.6vw, 9.2vh), 80px); line-height: 1.04; font-weight: 500; letter-spacing: -.02em; text-wrap: balance">A lifetime of notes on one endless board. <em style="font-weight: 400; color: var(--graphite)">Books grow out of it.</em></h1>
+<p class="in" style="--dl: .22s; max-width: 600px; margin: 22px 0 0; font-size: 19px; line-height: 29px; color: var(--graphite); text-wrap: pretty">Collect notes, quotes and photos. Tie related ones with coloured threads. Drag them into a book that remembers where each passage came from.</p>
+<div class="in" style="--dl: .32s; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 26px">
+<a class="primary" href="https://github.com/dm807cam/papertie/releases/latest/download/Papertie.dmg">Download for Mac</a>
+<a class="secondary" href="#board">See how it works</a>
+</div>
+</div>
+<div class="strip" aria-hidden="true" style="position: relative; flex: none; align-self: center; width: 0; height: 250px; margin-top: auto; z-index: 1">
+<div class="hg" style="--k: 1">
+<svg width="2" height="2" fill="none" style="position: absolute; left: 0; top: 0; overflow: visible">
+<path class="indraw" pathLength="1" d="M-250 107 C-200 107 -200 67 -150 67" style="--dl: 1s; stroke: var(--tie); stroke-width: 1.6"></path>
+<path class="indraw" pathLength="1" d="M90 67 C140 67 140 127 190 127" style="--dl: 1.5s; stroke: var(--tie); stroke-width: 1.6"></path>
+<path class="indraw" pathLength="1" d="M410 127 C455 127 455 72 500 72" style="--dl: 2s; stroke: var(--tie); stroke-width: 1.6"></path>
+<g stroke-width="2" style="fill: var(--tie); stroke: var(--card)">
+<circle class="inpop" cx="-250" cy="107" r="5" style="--dl: .95s"></circle><circle class="inpop" cx="-150" cy="67" r="5" style="--dl: 1.6s"></circle>
+<circle class="inpop" cx="90" cy="67" r="5" style="--dl: 1.6s"></circle><circle class="inpop" cx="190" cy="127" r="5" style="--dl: 2.1s"></circle>
+<circle class="inpop" cx="410" cy="127" r="5" style="--dl: 2.1s"></circle><circle class="inpop" cx="500" cy="72" r="5" style="--dl: 2.6s"></circle>
+</g>
+</svg>
+<div class="card in" style="--dl: .5s; left: -470px; top: 50px; width: 220px; height: 114px"><span class="dot" style="background: var(--tie)"></span><p class="t">The box of notes</p><p class="b">For every book he read, a card. Over a life, the boxes became his memory.</p></div>
+<div class="card in" style="--dl: .62s; left: -150px; top: 0; width: 240px"><span class="dot" style="background: var(--tie)"></span><p class="q">“To remember is to connect. What stays alone, we forget.”</p><p class="ref">Notebook 3, p. 12</p></div>
+<div class="card in" style="--dl: .74s; left: 190px; top: 70px; width: 220px; height: 114px"><span class="dot" style="background: var(--tie)"></span><p class="t">Luhmann’s slip-box</p><p class="b">Some 90,000 cards, filed by where a thought branched, not by subject.</p></div>
+<div class="card in" style="--dl: .86s; left: 500px; top: -10px; width: 200px; padding: 0; overflow: hidden"><img src="harbour.svg" alt="" style="display: block; width: 100%; aspect-ratio: 200 / 124; object-fit: cover"><span class="dot" style="background: var(--tie)"></span><p class="serif" style="margin: 0; padding: 10px 14px 12px; font-size: 14px; line-height: 19px; font-style: italic">The harbour at dawn</p></div>
+</div>
+<div class="hg" style="--k: 2.2">
+<div class="card in" style="--dl: .9s; left: -760px; top: 10px; width: 210px; display: flex; gap: 10px; opacity: .6"><span class="ring">?</span><p class="t">What makes a note last?</p></div>
+<div class="card in" style="--dl: 1s; left: 790px; top: 100px; width: 210px; opacity: .6"><p class="t">The reading room</p><p class="b">Cambridge, autumn. Green lamps, no talking.</p></div>
+</div>
+</div>
+</header>
+
+<!-- the problem: scattered, then gathered -->
+<section id="problem" class="view" style="position: relative; padding: 150px 0 70px; overflow: hidden">
+<div style="max-width: 940px; margin: 0 auto; padding: 0 24px; text-align: center">
+<p class="lab sp rise" style="--a: .02; --d: .2">The problem</p>
+<h2 class="serif sp rise" style="--a: .06; --d: .24; margin: 18px 0 0; font-size: clamp(30px, 3.9vw, 54px); line-height: 1.14; font-weight: 500; letter-spacing: -.015em; text-wrap: balance">Ideas scatter across apps and notebooks, lose their source, and never make it into the writing.</h2>
+</div>
+<div aria-hidden="true" style="position: relative; height: 330px; margin-top: 70px">
+<div class="card sp gather" style="--a: .16; --d: .7; --x: -190px; --y: -70px; --r: -9deg; --bl: 2.5px; left: calc(50% - 540px); top: 40px; width: 200px"><p class="q" style="font-size: 17px; line-height: 23px">“The card index marks the conquest of three-dimensional writing.”</p><p class="ref sp fade" style="--a: .82; --d: .16">Benjamin, One-Way Street</p></div>
+<div class="card sp gather" style="--a: .22; --d: .7; --x: 80px; --y: 130px; --r: 6deg; --bl: 0px; left: calc(50% - 320px); top: 40px; width: 200px"><p class="t">Luhmann’s slip-box</p><p class="b">Some 90,000 cards, filed by where a thought branched.</p></div>
+<div class="card sp gather" style="--a: .2; --d: .7; --x: -30px; --y: -120px; --r: -4deg; --bl: 1px; left: calc(50% - 100px); top: 40px; width: 200px; padding: 0; overflow: hidden"><img src="harbour.svg" alt="" style="display: block; width: 100%; aspect-ratio: 200 / 124; object-fit: cover"><p class="serif" style="margin: 0; padding: 10px 14px 12px; font-size: 14px; line-height: 19px; font-style: italic">The harbour at dawn</p></div>
+<div class="card sp gather" style="--a: .26; --d: .7; --x: 150px; --y: 90px; --r: 11deg; --bl: 3px; left: calc(50% + 120px); top: 40px; width: 200px"><p class="q" style="font-size: 17px; line-height: 23px">“To remember is to connect.”</p><p class="ref sp fade" style="--a: .9; --d: .1">Notebook 3, p. 12</p></div>
+<div class="card sp gather" style="--a: .18; --d: .7; --x: 230px; --y: -90px; --r: -7deg; --bl: 1.5px; left: calc(50% + 340px); top: 40px; width: 200px; display: flex; gap: 10px"><span class="ring">?</span><p class="t">What makes a note last?</p></div>
+</div>
+<p class="serif sp rise" style="--a: .84; --d: .16; max-width: 640px; margin: 0 auto; padding: 0 24px; text-align: center; font-size: clamp(21px, 2.1vw, 28px); line-height: 1.35; text-wrap: balance">Papertie gathers them on one board, and a quote keeps its source.</p>
+</section>
+
+<div class="view" aria-hidden="true" style="display: flex; justify-content: center; height: 150px"><svg width="120" height="150" viewBox="0 0 120 150" fill="none" style="overflow: visible"><path class="sp draw" pathLength="1" d="M40 8 C40 78 80 72 80 142" style="--a: .1; --d: .78; stroke: var(--tie); stroke-width: 1.6"></path><circle class="sp pop" cx="40" cy="8" r="5" stroke-width="2" style="--a: .02; --d: .1; fill: var(--tie); stroke: var(--desk)"></circle><circle class="sp pop" cx="80" cy="142" r="5" stroke-width="2" style="--a: .86; --d: .1; fill: var(--tie); stroke: var(--desk)"></circle></svg></div>
+
+<!-- the board: collect, tie, focus -->
+<section id="board" class="track" style="--len: 4.2">
+<div class="stage boardstage" style="--sh: 810px">
+<div class="world" role="img" aria-label="The Papertie board. Note cards land on a dotted desk, a crimson thread ties five of them together, and the rest fade while that thread is in focus.">
+<svg width="1440" height="900" fill="none" aria-hidden="true" style="position: absolute; left: 0; top: 0; overflow: visible">
+<path class="sp draw" pathLength="1" d="M510 207 C535 207 535 415 560 415" style="--a: .36; --d: .06; stroke: var(--tie); stroke-width: 1.6"></path>
+<path class="sp draw" pathLength="1" d="M800 415 C825 415 825 207 850 207" style="--a: .43; --d: .06; stroke: var(--tie); stroke-width: 1.6"></path>
+<path class="sp draw" pathLength="1" d="M1070 207 C1100 207 1100 382 1130 382" style="--a: .5; --d: .06; stroke: var(--tie); stroke-width: 1.6"></path>
+<path class="sp draw" pathLength="1" d="M1130 382 C1115 382 1115 619 1100 619" style="--a: .57; --d: .06; stroke: var(--tie); stroke-width: 1.6"></path>
+<g stroke-width="2" style="fill: var(--tie); stroke: var(--card)">
+<circle class="sp pop" cx="510" cy="207" r="5" style="--a: .35; --d: .03"></circle><circle class="sp pop" cx="560" cy="415" r="5" style="--a: .41; --d: .03"></circle>
+<circle class="sp pop" cx="800" cy="415" r="5" style="--a: .42; --d: .03"></circle><circle class="sp pop" cx="850" cy="207" r="5" style="--a: .48; --d: .03"></circle>
+<circle class="sp pop" cx="1070" cy="207" r="5" style="--a: .49; --d: .03"></circle><circle class="sp pop" cx="1130" cy="382" r="5" style="--a: .55; --d: .03"></circle>
+<circle class="sp pop" cx="1100" cy="619" r="5" style="--a: .62; --d: .03"></circle>
+</g>
+<g class="dimmable" style="opacity: var(--dimf)">
+<path class="sp draw" pathLength="1" d="M500 668 C530 668 530 667 560 667" style="--a: .62; --d: .04; stroke: var(--moss); stroke-width: 1.6"></path>
+<circle class="sp pop" cx="500" cy="668" r="5" stroke-width="2" style="--a: .61; --d: .03; fill: var(--moss); stroke: var(--card)"></circle><circle class="sp pop" cx="560" cy="667" r="5" stroke-width="2" style="--a: .65; --d: .03; fill: var(--moss); stroke: var(--card)"></circle>
+</g>
+</svg>
+<div class="card sp land dimmable" style="--a: -1; left: 570px; top: 128px; width: 210px"><p class="t">The reading room</p><p class="b">Cambridge, autumn. Green lamps, no talking.</p></div>
+<div class="card sp land dimmable" style="--a: .14; --d: .06; left: 1220px; top: 96px; width: 190px"><p class="t">Commonplace books</p><p class="b">Locke indexed by first letter and first vowel.</p></div>
+<div class="card sp land dimmable" style="--a: .06; --d: .06; left: 290px; top: 390px; width: 210px; display: flex; gap: 10px"><span class="ring">?</span><p class="t">What makes a note last?</p></div>
+<div class="card sp land dimmable" style="--a: .2; --d: .06; left: 290px; top: 600px; width: 210px; height: 136px"><span class="dot sp pop" style="--a: .61; --d: .03; background: var(--moss)"></span><p class="q">“The card index marks the conquest of three-dimensional writing.”</p></div>
+<div class="card sp land dimmable" style="--a: .23; --d: .06; left: 560px; top: 628px; width: 200px; height: 78px"><span class="dot sp pop" style="--a: .65; --d: .03; background: var(--moss)"></span><p class="t">Lantern festival</p><p class="b">By the river at dusk.</p></div>
+<div class="card sp land dimmable" style="--a: .26; --d: .06; left: 1210px; top: 560px; width: 200px"><p class="t">Thinking twice</p><p class="b">Once while reading, once while ordering.</p></div>
+<div class="card sp land" style="--a: -1; left: 290px; top: 150px; width: 220px; height: 114px"><span class="dot sp pop" style="--a: .35; --d: .03; background: var(--tie)"></span><p class="t">The box of notes</p><p class="b">For every book he read, a card. Over a life, the boxes became his memory.</p></div>
+<div class="card sp land" style="--a: -1; left: 560px; top: 330px; width: 240px; height: 170px"><i class="sp fade" style="--a: .74; --d: .06; position: absolute; inset: 0; border-radius: 12px; box-shadow: 0 0 0 2.5px var(--accent), 0 2px 4px rgba(0,0,0,.06), 0 18px 40px rgba(0,0,0,.12); pointer-events: none"></i><span class="dot sp pop" style="--a: .41; --d: .03; background: var(--tie)"></span><p class="q">“To remember is to connect. What stays alone, we forget.”</p><p class="ref">Notebook 3, p. 12</p><div style="display: flex; align-items: center; gap: 6px; margin-top: 12px; padding-top: 10px; border-top: .5px solid var(--hairline); font-size: 11px; line-height: 14px; color: var(--pencil)"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"></path><path d="M4 19V5"></path></svg>Used in <span style="color: var(--ink)">Field notes · Ch. 1</span></div></div>
+<div class="card sp land" style="--a: .02; --d: .06; left: 850px; top: 150px; width: 220px; height: 114px"><span class="dot sp pop" style="--a: .48; --d: .03; background: var(--tie)"></span><p class="t">Luhmann’s slip-box</p><p class="b">Some 90,000 cards, filed by where a thought branched, not by subject.</p></div>
+<div class="card sp land" style="--a: .1; --d: .06; left: 1130px; top: 300px; width: 200px; height: 165px; padding: 0; overflow: hidden"><img src="harbour.svg" alt="" style="display: block; width: 100%; aspect-ratio: 200 / 124; object-fit: cover"><span class="dot sp pop" style="--a: .55; --d: .03; background: var(--tie)"></span><p class="serif" style="margin: 0; padding: 10px 14px 12px; font-size: 14px; line-height: 19px; font-style: italic">The harbour at dawn</p></div>
+<div class="card sp land" style="--a: .17; --d: .06; left: 880px; top: 560px; width: 220px; height: 118px"><span class="dot sp pop" style="--a: .62; --d: .03; background: var(--tie)"></span><p class="t">Paper keeps what we let go of</p><p class="b">— and gives it back when we are ready.</p></div>
+<div class="glass sp rise" style="--a: .72; --d: .07; position: absolute; left: 640px; top: 56px; display: flex; align-items: center; gap: 6px; height: 40px; padding: 0 6px 0 14px; border-radius: 20px; font-size: 13px; line-height: 18px; white-space: nowrap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="3.5"></circle></svg><span style="color: var(--pencil)">Focus</span><span class="dot" style="background: var(--tie)"></span><span style="font-weight: 500">On memory</span><i style="width: 1px; height: 18px; margin: 0 8px; background: var(--hairline)"></i><span style="width: 28px; text-align: center; opacity: .4">−</span><span style="color: var(--pencil)">1 step</span><span style="width: 28px; text-align: center">+</span><span style="display: inline-flex; align-items: center; height: 30px; padding: 0 14px; border-radius: 15px; background: var(--fill); font-weight: 500">Done</span></div>
+</div>
+<div class="glass" aria-hidden="true" style="position: absolute; left: calc(50% + var(--shift, 166px)); bottom: 22px; transform: translateX(-50%); display: flex; align-items: center; gap: 2px; height: 52px; padding: 0 6px; border-radius: 26px">
+<span style="display: flex; align-items: center; justify-content: center; width: 44px; height: 36px; border-radius: 18px; background: var(--fill)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 3l14 8-6 2-3 6z"></path></svg></span>
+<span style="display: flex; align-items: center; justify-content: center; width: 44px; height: 36px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="3"></rect><path d="M12 9v6M9 12h6"></path></svg></span>
+<span style="display: flex; align-items: center; justify-content: center; width: 44px; height: 36px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="5" cy="18" r="2"></circle><circle cx="19" cy="6" r="2"></circle><path d="M7 18c6 0 4-12 10-12"></path></svg></span>
+<span style="display: flex; align-items: center; justify-content: center; width: 44px; height: 36px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"></rect><circle cx="9" cy="10" r="1.6"></circle><path d="m21 16-5-5-9 8"></path></svg></span>
+<i style="width: 1px; height: 22px; margin: 0 4px; background: var(--hairline)"></i>
+<span style="display: flex; align-items: center; justify-content: center; width: 44px; height: 36px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path></svg></span>
+</div>
+<div class="glass cap" style="position: absolute; left: 24px; top: 50%; z-index: 3; width: 300px; padding: 26px 24px 28px; border-radius: 18px; transform: translateY(-50%)">
+<p class="lab">The board</p>
+<h2 class="serif" style="margin: 10px 0 24px; font-size: 32px; line-height: 36px; font-weight: 500; letter-spacing: -.01em">Everything in plain view.</h2>
+<ol class="steps">
+<li class="step" style="--a: -1; --z: .33"><h3><i class="dot" style="background: var(--tie)"></i>Collect</h3><p>Notes, quotes, questions and photos. Four kinds of note, one card.</p></li>
+<li class="step" style="--a: .33; --z: .68"><h3><i class="dot" style="background: var(--tie)"></i>Tie</h3><p>Draw a coloured thread from note to note. A thread is one thought, and it can branch.</p></li>
+<li class="step" style="--a: .68; --z: 2"><h3><i class="dot" style="background: var(--tie)"></i>Focus</h3><p>Follow a single thread. Everything else steps back.</p></li>
+</ol>
+</div>
+</div>
+</section>
+
+<!-- scale: zoom out to half a million notes -->
+<section id="scale" class="track dark" style="--len: 3.2">
+<div class="stage" style="--sh: 760px">
+<div style="position: absolute; inset: 8px; border-radius: 28px; overflow: hidden; background: var(--desk); color: var(--ink)">
+<canvas class="galaxy" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; -webkit-mask-image: linear-gradient(90deg, transparent 22%, #000 46%); mask-image: linear-gradient(90deg, transparent 22%, #000 46%)"></canvas>
+<div class="scaletext" style="position: absolute; left: clamp(24px, 7vw, 104px); right: 24px; top: 50%; max-width: 500px; transform: translateY(-50%)">
+<p class="lab">Room for a lifetime</p>
+<h2 aria-label="500,000 notes on one board" style="margin: 0; font-weight: inherit; font-size: inherit"><span class="serif count" style="display: block; margin: 18px 0 4px; font-size: clamp(58px, 8.4vw, 124px); line-height: 1; font-weight: 500; letter-spacing: -.03em; font-variant-numeric: tabular-nums">500,000</span>
+<span class="serif" style="display: block; margin: 0 0 20px; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.25">notes on one board.</span></h2>
+<p style="max-width: 410px; margin: 0; font-size: 17px; line-height: 26px; color: var(--graphite)">Papertie is designed for a board of half a million. Zoom out, and a lifetime of reading is still a single board.</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="view" aria-hidden="true" style="display: flex; justify-content: center; height: 150px"><svg width="120" height="150" viewBox="0 0 120 150" fill="none" style="overflow: visible"><path class="sp draw" pathLength="1" d="M80 8 C80 78 40 72 40 142" style="--a: .1; --d: .78; stroke: var(--tie); stroke-width: 1.6"></path><circle class="sp pop" cx="80" cy="8" r="5" stroke-width="2" style="--a: .02; --d: .1; fill: var(--tie); stroke: var(--desk)"></circle><circle class="sp pop" cx="40" cy="142" r="5" stroke-width="2" style="--a: .86; --d: .1; fill: var(--tie); stroke: var(--desk)"></circle></svg></div>
+
+<!-- the book: drag, drop, remember -->
+<section id="book" class="track" style="--len: 4.2">
+<div class="stage" style="--sh: 900px">
+<div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 88px 24px 28px">
+<div class="bookcap" style="display: grid; grid-template-columns: minmax(0, 330px) minmax(0, 1fr); align-items: end; gap: 48px; width: 100%; max-width: 1120px">
+<div><p class="lab">The book</p><h2 class="serif" style="margin: 10px 0 0; font-size: 36px; line-height: 40px; font-weight: 500; letter-spacing: -.01em">Books grow out of the board.</h2></div>
+<ol class="steps row">
+<li class="step" style="--a: -1; --z: .44"><h3><i class="dot" style="background: var(--tie)"></i>Drag</h3><p>Pull a note from the Sources onto the page.</p></li>
+<li class="step" style="--a: .44; --z: .66"><h3><i class="dot" style="background: var(--tie)"></i>Drop</h3><p>It lands as a paragraph. The note stays on the board.</p></li>
+<li class="step" style="--a: .66; --z: 2"><h3><i class="dot" style="background: var(--tie)"></i>Remember</h3><p>The book knows which note each passage came from.</p></li>
+</ol>
+</div>
+<div class="win" role="img" aria-label="The writer. A note is dragged from the Sources onto the page, lands as a paragraph, and stays tied to the note it came from." style="position: relative; flex: 1 1 auto; display: flex; width: 100%; max-width: 1120px; min-height: 0; border-radius: 16px; overflow: hidden; background: var(--page); box-shadow: 0 0 0 .5px var(--hairline), 0 30px 80px rgba(0,0,0,.12)">
+<div class="pagecol">
+<article class="serif" style="grid-column: 2; font-size: 18px; line-height: 29px">
+<p class="lab" style="font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif">Chapter 1</p>
+<h3 style="margin: 8px 0 22px; font-size: 38px; line-height: 44px; font-weight: 500; letter-spacing: -.01em">On collecting</h3>
+<p class="first" style="position: relative; margin: 0 0 18px"><i class="pin" style="background: var(--tie)"></i>For every book he read, he wrote a card and put it in a box. Over a working life the boxes became his memory.</p>
+<div class="ins" aria-hidden="true" style="position: relative; height: 0"><div style="position: absolute; left: 0; right: 0; top: -10px; height: 2px; border-radius: 1px; background: var(--accent); opacity: calc(clamp(0, calc((var(--p) - .24) / .06), 1) * (1 - min(1, var(--dr) * 2.2)))"><i style="position: absolute; left: -5px; top: -3.5px; width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--accent); background: var(--page)"></i></div></div>
+<div class="slot"><div class="slotin" style="position: relative; padding-bottom: 18px; opacity: clamp(0, calc((var(--dr) - .5) / .5), 1)">
+<i aria-hidden="true" style="position: absolute; left: -12px; right: -12px; top: -3px; bottom: 13px; border-radius: 8px; background: color-mix(in srgb, var(--tie) 9%, transparent); opacity: var(--rm)"></i>
+<p style="position: relative; margin: 0"><i class="pin sp pop" style="--a: .53; --d: .04; background: var(--tie)"></i>Some 90,000 cards, filed by where a thought branched, not by subject.</p>
+<i class="chip dot chipdot sp fade" aria-hidden="true" style="--a: .7; --d: .06; position: absolute; left: calc(100% + 12px); top: 10px; background: var(--tie)"></i>
+</div></div>
+<blockquote style="position: relative; margin: 0 0 22px; padding-left: 26px; font-size: 22px; line-height: 31px; font-style: italic"><i class="pin" style="background: var(--tie)"></i>“To remember is to connect. What stays alone, we forget.”<small style="display: block; margin-top: 6px; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-size: 12px; line-height: 16px; font-style: normal; color: var(--pencil)">Notebook 3, p. 12</small></blockquote>
+<p style="margin: 0 0 18px; color: var(--pencil)">The cards do not lie in a drawer; they hang side by side, in plain view, and sometimes they answer one another.</p>
+</article>
+</div>
+<div class="glass src" style="position: relative; flex: none; width: 300px; margin: 8px; padding: 16px; border-radius: 18px; overflow: hidden; font-size: 13px; line-height: 18px">
+<div class="srcx" aria-hidden="true" style="display: flex; margin-bottom: 14px; padding: 2px; border-radius: 9px; background: var(--fill); font-size: 12px; line-height: 24px; text-align: center"><span style="flex: 1; border-radius: 7px; background: var(--card); font-weight: 500; box-shadow: 0 1px 2px rgba(0,0,0,.1)">Thread</span><span style="flex: 1">Search</span></div>
+<div style="display: flex; align-items: center; gap: 8px; height: 28px; margin-bottom: 14px; padding: 0 10px; border-radius: 8px; background: var(--fill)"><span class="dot" style="background: var(--tie)"></span>On memory<span aria-hidden="true" style="margin-left: auto">⌄</span></div>
+<div class="srcx" style="margin-bottom: 12px"><div class="card" style="position: relative; color: var(--pencil)"><span class="dot" style="opacity: .6; background: var(--tie)"></span><p class="t">The box of notes</p><p class="b" style="color: var(--pencil)">For every book he read, a card.</p></div><p class="ref" style="margin-top: 6px">Used in the chapter</p></div>
+<div style="position: relative; margin-bottom: 12px"><div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 0; bottom: 20px; border-radius: 12px; border: 1.5px dashed rgba(0,0,0,.18); opacity: var(--out)"></div><div class="card srccard" style="position: relative; opacity: calc(1 - var(--out)); color: color-mix(in srgb, var(--pencil) calc(var(--dr) * 100%), var(--ink))"><i aria-hidden="true" style="position: absolute; inset: 0; border-radius: 12px; box-shadow: 0 0 0 1.5px var(--tie); opacity: var(--rm); pointer-events: none"></i><span class="dot" style="background: var(--tie); opacity: calc(1 - .4 * var(--dr))"></span><p class="t">Luhmann’s slip-box</p><p class="b" style="color: color-mix(in srgb, var(--pencil) calc(var(--dr) * 100%), var(--graphite))">Some 90,000 cards, filed by where a thought branched, not by subject.</p></div><p class="ref" style="height: 14px; margin-top: 6px; opacity: var(--dr)">Used in the chapter</p></div>
+<div class="srcx" style="margin-bottom: 12px"><div class="card" style="position: relative; color: var(--pencil)"><span class="dot" style="opacity: .6; background: var(--tie)"></span><p class="q" style="font-size: 18px; line-height: 24px">“To remember is to connect. What stays alone, we forget.”</p></div><p class="ref" style="margin-top: 6px">Quoted</p></div>
+<div class="srcx" aria-hidden="true"><div class="card" style="position: relative; padding: 0; overflow: hidden"><img src="harbour.svg" alt="" style="display: block; width: 100%; aspect-ratio: 200 / 124; object-fit: cover"><span class="dot" style="background: var(--tie)"></span></div></div>
+<p class="srcx" style="position: absolute; left: 0; right: 0; bottom: 0; margin: 0; padding: 12px; text-align: center; font-size: 12px; line-height: 16px; color: var(--pencil); background: var(--page)">Drag into the page, or press ⌘K</p>
+</div>
+<svg class="rtie" aria-hidden="true" fill="none" style="position: absolute; left: 0; top: 0; z-index: 4; width: 100%; height: 100%; overflow: visible; pointer-events: none"><path class="rpath sp draw" pathLength="1" d="M0 0" style="--a: .74; --d: .12; stroke: var(--tie); stroke-width: 1.6"></path><circle class="rend sp pop" cx="-20" cy="-20" r="5" stroke-width="2" style="--a: .85; --d: .04; fill: var(--tie); stroke: var(--card)"></circle></svg>
+<div class="ghost" aria-hidden="true"><div class="card"><span class="dot" style="background: var(--tie)"></span><p class="t">Luhmann’s slip-box</p><p class="b">Some 90,000 cards, filed by where a thought branched, not by subject.</p></div><div class="glass" style="position: absolute; left: 50%; top: calc(100% + 12px); display: flex; align-items: center; height: 30px; padding: 0 14px; border-radius: 15px; font-size: 12px; white-space: nowrap; transform: translateX(-50%); opacity: calc(clamp(0, calc((var(--p) - .28) / .06), 1) * (1 - clamp(0, calc((var(--p) - .42) / .03), 1)))">Drop as paragraph · ⌥ moves the note</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- the shelf -->
+<section class="view" style="padding: 90px 24px 110px; text-align: center; overflow: hidden">
+<h2 class="serif sp rise" style="--a: .05; --d: .3; max-width: 760px; margin: 0 auto; font-size: clamp(28px, 3.3vw, 46px); line-height: 1.14; font-weight: 500; letter-spacing: -.015em; text-wrap: balance">One board. As many books as you have in you.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, 150px); justify-content: center; gap: 28px; max-width: 1040px; margin: 64px auto 0; padding-bottom: 1px; clip-path: inset(-40px -40px 0 -40px); border-bottom: .5px solid var(--hairline)">
+<div class="cover sp" style="--a: .3; --d: .34; background: #F1DEDB">Field notes<svg width="150" height="208" fill="none" stroke="#C9659A" stroke-width="1.5" aria-hidden="true"><path d="M22 184 C58 184 58 174 94 174"></path><g fill="#C9659A" stroke="none"><circle cx="22" cy="184" r="3"></circle><circle cx="94" cy="174" r="3"></circle></g></svg></div>
+<div class="cover sp" style="--a: .36; --d: .34; background: #DCE3EC">On collecting<svg width="150" height="208" fill="none" stroke="#2F7BBF" stroke-width="1.5" aria-hidden="true"><path d="M22 184 C61.5 184 61.5 173 101 173"></path><g fill="#2F7BBF" stroke="none"><circle cx="22" cy="184" r="3"></circle><circle cx="101" cy="173" r="3"></circle></g></svg></div>
+<div class="cover sp" style="--a: .42; --d: .34; background: #E4E8D6">Winter letters<svg width="150" height="208" fill="none" stroke="#5E8B3A" stroke-width="1.5" aria-hidden="true"><path d="M22 184 C65 184 65 172 108 172"></path><g fill="#5E8B3A" stroke="none"><circle cx="22" cy="184" r="3"></circle><circle cx="108" cy="172" r="3"></circle></g></svg></div>
+<div class="cover sp" style="--a: .48; --d: .34; background: #EDE6F0">The paper garden<svg width="150" height="208" fill="none" stroke="#7A5CC2" stroke-width="1.5" aria-hidden="true"><path d="M22 184 C58 184 58 171 94 171"></path><g fill="#7A5CC2" stroke="none"><circle cx="22" cy="184" r="3"></circle><circle cx="94" cy="171" r="3"></circle></g></svg></div>
+<div class="cover sp" style="--a: .54; --d: .34; background: #EFE6CF">Essays 2026<svg width="150" height="208" fill="none" stroke="#BF761A" stroke-width="1.5" aria-hidden="true"><path d="M22 184 C61.5 184 61.5 170 101 170"></path><g fill="#BF761A" stroke="none"><circle cx="22" cy="184" r="3"></circle><circle cx="101" cy="170" r="3"></circle></g></svg></div>
+<div class="cover sp" style="--a: .6; --d: .34; background: #2B2B2E; color: #F5F3EE">Dissertation<svg width="150" height="208" fill="none" stroke="#D9B26A" stroke-width="1.5" aria-hidden="true"><path d="M22 184 C65 184 65 174 108 174"></path><g fill="#D9B26A" stroke="none"><circle cx="22" cy="184" r="3"></circle><circle cx="108" cy="174" r="3"></circle></g></svg></div>
+</div>
+</section>
+
+<!-- why it is built this way -->
+<section id="why" style="padding: 0 8px">
+<div style="padding: clamp(64px, 8vw, 120px) clamp(20px, 6.5vw, 104px); border-radius: 28px; background: var(--page); box-shadow: 0 0 0 .5px var(--hairline), 0 8px 28px rgba(0,0,0,.04)">
+
+<div class="view" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); align-items: center; gap: clamp(32px, 5vw, 72px)">
+<div>
+<p class="lab sp rise" style="--a: .1; --d: .3">Native</p>
+<h2 class="serif sp rise" style="--a: .14; --d: .3; margin: 14px 0 0; font-size: clamp(32px, 3.8vw, 52px); line-height: 1.08; font-weight: 500; letter-spacing: -.015em">A truly native Mac app.</h2>
+<p class="sp rise" style="--a: .2; --d: .3; max-width: 470px; margin: 18px 0 0; font-size: 17px; line-height: 26px; color: var(--graphite)">Made for the Mac. Papertie takes its accent colour from your System Settings and follows your appearance: light by day, dark as a desk at night.</p>
+<div class="sp rise" style="--a: .28; --d: .3; display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 12px 20px; margin-top: 30px; font-size: 13px">
+<span id="lbl-accent" style="color: var(--pencil)">Accent</span>
+<div role="group" aria-labelledby="lbl-accent" style="display: flex; flex-wrap: wrap; gap: 2px; margin-left: -6px">
+<button type="button" class="sw" data-accent="#0A7AFF" aria-label="Blue accent" aria-pressed="true"><span style="background: #0A7AFF"></span></button>
+<button type="button" class="sw" data-accent="#A550A7" aria-label="Purple accent" aria-pressed="false"><span style="background: #A550A7"></span></button>
+<button type="button" class="sw" data-accent="#F74F9E" aria-label="Pink accent" aria-pressed="false"><span style="background: #F74F9E"></span></button>
+<button type="button" class="sw" data-accent="#FF5257" aria-label="Red accent" aria-pressed="false"><span style="background: #FF5257"></span></button>
+<button type="button" class="sw" data-accent="#F7821B" aria-label="Orange accent" aria-pressed="false"><span style="background: #F7821B"></span></button>
+<button type="button" class="sw" data-accent="#FFC600" aria-label="Yellow accent" aria-pressed="false"><span style="background: #FFC600"></span></button>
+<button type="button" class="sw" data-accent="#62BA46" aria-label="Green accent" aria-pressed="false"><span style="background: #62BA46"></span></button>
+<button type="button" class="sw" data-accent="#8C8C8C" aria-label="Graphite accent" aria-pressed="false"><span style="background: #8C8C8C"></span></button>
+</div>
+<span id="lbl-look" style="color: var(--pencil)">Appearance</span>
+<div role="group" aria-labelledby="lbl-look" style="display: inline-flex; justify-self: start; padding: 2px; border-radius: 9px; background: var(--fill)">
+<button type="button" class="seg" data-look="" aria-pressed="true">Light</button>
+<button type="button" class="seg" data-look="dark" aria-pressed="false">Dark</button>
+</div>
+</div>
+</div>
+<div class="sp rise" style="--a: .24; --d: .4">
+<div class="pv" aria-hidden="true" style="position: relative; height: clamp(250px, 58vw, 380px); border-radius: 18px; overflow: hidden; background-color: var(--desk); background-image: radial-gradient(var(--dot) 1px, transparent 1.2px); background-size: 24px 24px; color: var(--ink); box-shadow: inset 0 0 0 .5px var(--hairline)">
+<div style="position: absolute; left: 50%; top: 50%; width: 520px; height: 330px; margin: -165px 0 0 -260px; transform: scale(var(--pvs, 1))">
+<svg width="520" height="330" fill="none" style="position: absolute; left: 0; top: 0"><path d="M220 63 C255 63 255 172 290 172" stroke-width="1.6" style="stroke: var(--tie)"></path><circle cx="220" cy="63" r="5" stroke-width="2" style="fill: var(--tie); stroke: var(--card)"></circle><circle cx="290" cy="172" r="5" stroke-width="2" style="fill: var(--tie); stroke: var(--card)"></circle></svg>
+<div class="card" style="left: 20px; top: 24px; width: 200px"><span class="dot" style="background: var(--tie)"></span><p class="t">The box of notes</p><p class="b">A card for every book.</p></div>
+<div class="card" style="left: 290px; top: 120px; width: 210px; box-shadow: 0 0 0 2.5px var(--accent), 0 2px 4px rgba(0,0,0,.06), 0 18px 40px rgba(0,0,0,.12)"><span class="dot" style="background: var(--tie)"></span><p class="q" style="font-size: 18px; line-height: 24px">“To remember is to connect.”</p><p class="ref">Notebook 3, p. 12</p></div>
+<div class="glass" style="position: absolute; left: 50%; bottom: 4px; display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 8px 0 16px; border-radius: 22px; font-size: 13px; white-space: nowrap; transform: translateX(-50%)"><span style="color: var(--pencil)">Focus</span><span class="dot" style="background: var(--tie)"></span><span style="font-weight: 500">On memory</span><i style="width: 1px; height: 18px; margin: 0 4px; background: var(--hairline)"></i><span style="width: 20px; text-align: center; opacity: .4">−</span><span style="color: var(--pencil)">1 step</span><span style="width: 20px; text-align: center">+</span><span style="display: inline-flex; align-items: center; height: 28px; padding: 0 14px; border-radius: 14px; background: var(--fill); font-weight: 500">Done</span></div>
+</div>
+</div>
+<p style="margin: 12px 2px 0; font-size: 12px; line-height: 17px; color: var(--pencil)">Try it. The card you select takes your accent colour; the ties keep their own.</p>
+</div>
+</div>
+
+<div class="view" style="margin-top: clamp(72px, 9vw, 130px); padding-top: clamp(64px, 8vw, 110px); border-top: .5px solid var(--hairline)">
+<p class="lab">Private by construction</p>
+<p class="serif" style="display: flex; flex-wrap: wrap; gap: 0 .42em; margin: 22px 0 0; font-size: clamp(42px, 7.6vw, 112px); line-height: 1.04; font-weight: 500; letter-spacing: -.025em; color: var(--pencil)"><span class="strike">Account.<i class="sp" aria-hidden="true" style="--a: .18; --d: .2"></i></span><span class="strike">Server.<i class="sp" aria-hidden="true" style="--a: .36; --d: .2"></i></span><span class="strike">Tracking.<i class="sp" aria-hidden="true" style="--a: .54; --d: .2"></i></span></p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); align-items: start; gap: 24px clamp(32px, 5vw, 72px); margin-top: 40px">
+<h2 class="serif sp rise" style="--a: .7; --d: .2; margin: 0; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.12; font-weight: 500; letter-spacing: -.015em; text-wrap: balance">None of them. Your work stays on your Mac.</h2>
+<div class="sp rise" style="--a: .76; --d: .2">
+<p style="max-width: 470px; margin: 4px 0 0; font-size: 17px; line-height: 26px; color: var(--graphite)">There is nothing to sign up for and nothing to log in to. Papertie has no server to send your notes and books to.</p>
+</div>
+</div>
+</div>
+
+<div class="view" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); align-items: center; gap: clamp(40px, 5vw, 72px); margin-top: clamp(72px, 9vw, 130px); padding-top: clamp(64px, 8vw, 110px); border-top: .5px solid var(--hairline)">
+<div>
+<p class="lab sp rise" style="--a: .1; --d: .3">Never locked in</p>
+<h2 class="serif sp rise" style="--a: .14; --d: .3; margin: 14px 0 0; font-size: clamp(32px, 3.8vw, 52px); line-height: 1.08; font-weight: 500; letter-spacing: -.015em">Export to Markdown and Word.</h2>
+<p class="sp rise" style="--a: .2; --d: .3; max-width: 470px; margin: 18px 0 0; font-size: 17px; line-height: 26px; color: var(--graphite)">A book leaves Papertie as plain Markdown or as a Word document. What you write is yours to take anywhere.</p>
+</div>
+<div class="sheets" aria-hidden="true" style="display: grid; gap: 28px; width: 100%; max-width: 580px; justify-self: center; padding: 12px 0">
+<div class="sp" style="--a: .3; --d: .5; transform: translate3d(calc((1 - var(--e)) * (50% + 14px)), 0, 0) rotate(calc(var(--e) * -2deg))">
+<div class="sheet" style="font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 10.5px; line-height: 17px; color: var(--ink)">
+<p style="margin: 0 0 10px; font-weight: 600"><span style="color: var(--pencil)"># </span>Field notes</p>
+<p style="margin: 0 0 10px; font-weight: 600"><span style="color: var(--pencil)">## </span>On collecting</p>
+<p style="margin: 0 0 10px">Who writes thinks twice: once while reading, once while ordering.</p>
+<p style="margin: 0 0 10px"><span style="color: var(--pencil)">&gt; </span>To remember is to connect. What stays alone, we forget.<br><span style="color: var(--pencil)">&gt;<br>&gt; </span>Notebook 3, p. 12</p>
+<p style="margin: 0 0 10px">Some 90,000 cards, filed by where a thought branched.<span style="color: var(--pencil)">[^1]</span></p>
+<p style="margin: 0 0 10px; font-weight: 600"><span style="color: var(--pencil)">### </span>The card as a partner</p>
+<p style="margin: 0 0 10px">A note that is never answered stays a note.</p>
+<p style="margin: 0; color: var(--pencil)">[^1]: Schmidt, 2016</p>
+</div>
+<p class="sp fade" style="--a: .74; --d: .2; margin: 12px 0 0; font-size: 12px; line-height: 16px; color: var(--graphite); text-align: center">Field notes.md</p>
+</div>
+<div class="sp" style="--a: .3; --d: .5; position: relative; z-index: 1; transform: translate3d(calc((1 - var(--e)) * (-50% - 14px)), 0, 0) rotate(calc(var(--e) * 1.6deg))">
+<div class="sheet word">
+<p style="margin: 0 0 14px; font-size: 22px; line-height: 26px">Field notes</p>
+<p style="margin: 0 0 7px; font-size: 16px; line-height: 20px">On collecting</p>
+<p>Who writes thinks twice: once while reading, once while ordering.</p>
+<p style="padding: 0 18px">To remember is to connect. What stays alone, we forget.</p>
+<p style="padding: 0 18px">Notebook 3, p. 12</p>
+<p>Some 90,000 cards, filed by where a thought branched.<sup style="font-size: .7em; line-height: 0">1</sup></p>
+<p style="margin: 12px 0 7px; font-size: 12px; line-height: 15px">The card as a partner</p>
+<p>A note that is never answered stays a note.</p>
+<p class="note"><sup style="font-size: .8em; line-height: 0">1</sup> Schmidt, 2016</p>
+</div>
+<p class="sp fade" style="--a: .74; --d: .2; margin: 12px 0 0; font-size: 12px; line-height: 16px; color: var(--graphite); text-align: center">Field notes.docx</p>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<div class="view" aria-hidden="true" style="display: flex; justify-content: center; height: 150px; margin-top: 40px"><svg width="120" height="150" viewBox="0 0 120 150" fill="none" style="overflow: visible"><path class="sp draw" pathLength="1" d="M40 8 C40 78 60 72 60 142" style="--a: .1; --d: .78; stroke: var(--tie); stroke-width: 1.6"></path><circle class="sp pop" cx="40" cy="8" r="5" stroke-width="2" style="--a: .02; --d: .1; fill: var(--tie); stroke: var(--desk)"></circle><circle class="sp pop" cx="60" cy="142" r="5" stroke-width="2" style="--a: .86; --d: .1; fill: var(--tie); stroke: var(--desk)"></circle></svg></div>
+
+<!-- download -->
+<section id="download" class="view" style="display: flex; flex-direction: column; align-items: center; padding: 40px 24px 110px; text-align: center">
+<div aria-hidden="true" style="position: relative; width: 120px; height: 120px; border-radius: 27px; overflow: hidden; background: #F3F0EA; box-shadow: inset 0 0 0 .5px rgba(0,0,0,.08), inset 0 1px 0 #fff, 0 10px 30px rgba(0,0,0,.12)">
+<div class="sp" style="--a: .08; --d: .34; position: absolute; left: 19px; top: 24px; width: 51px; height: 62px; border-radius: 8.5px; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.12); opacity: var(--t); transform: translate3d(calc((1 - var(--e)) * -34px), calc((1 - var(--e)) * 12px), 0) rotate(calc(-6deg - (1 - var(--e)) * 14deg))"></div>
+<div class="sp" style="--a: .2; --d: .34; position: absolute; left: 54px; top: 37.5px; width: 51px; height: 62px; border-radius: 8.5px; background: #fff; box-shadow: 0 4px 10px rgba(0,0,0,.14); opacity: var(--t); transform: translate3d(calc((1 - var(--e)) * 34px), calc((1 - var(--e)) * -12px), 0) rotate(calc(4deg + (1 - var(--e)) * 14deg))"></div>
+<svg width="120" height="120" viewBox="0 0 128 128" fill="none" style="position: absolute; left: 0; top: 0"><path class="sp draw" pathLength="1" d="M42 50 C58 50 66 84 86 84" stroke-width="3.2" style="--a: .52; --d: .26; stroke: var(--tie)"></path><circle class="sp pop" cx="42" cy="50" r="5" style="--a: .5; --d: .06; fill: var(--tie)"></circle><circle class="sp pop" cx="86" cy="84" r="5" style="--a: .76; --d: .06; fill: var(--tie)"></circle></svg>
+</div>
+<h2 class="serif" style="margin: 36px 0 0; font-size: clamp(40px, 5.4vw, 76px); line-height: 1.04; font-weight: 500; letter-spacing: -.02em">Start with one note.</h2>
+<p style="max-width: 500px; margin: 18px 0 0; font-size: 19px; line-height: 29px; color: var(--graphite); text-wrap: pretty">A new board starts empty. The first book can wait.</p>
+<a class="primary" href="https://github.com/dm807cam/papertie/releases/latest/download/Papertie.dmg" style="margin-top: 30px">Download for Mac</a>
+<p style="margin: 16px 0 0; font-size: 12px; line-height: 17px; color: var(--pencil)">Needs macOS 26 or later and a Mac with Apple silicon.</p>
+</section>
+
+</main>
+
+<footer style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; max-width: 1160px; margin: 0 auto; padding: 26px 24px 36px; border-top: .5px solid var(--hairline); font-size: 12px; line-height: 17px; color: var(--pencil)">
+<span><span class="serif" style="font-size: 16px; font-weight: 500; color: var(--ink)">Papertie</span> A Mac app for notes that become books.</span>
+<span><a class="quiet" href="mailto:hello@papertie.app">hello@papertie.app</a> · © 2026. All rights reserved.</span>
+</footer>
+
+</div>
+</body>
+</html>

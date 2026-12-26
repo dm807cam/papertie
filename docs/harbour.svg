@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 248" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9FB4C4"></stop><stop offset="1" stop-color="#F2D3AE"></stop></linearGradient>
+  <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#E3C3A2"></stop><stop offset="1" stop-color="#6F8CA0"></stop></linearGradient></defs>
+  <rect width="400" height="132" fill="url(#sky)"></rect><rect y="130" width="400" height="118" fill="url(#sea)"></rect>
+  <circle cx="286" cy="112" r="15" fill="#FBE9CC"></circle>
+  <path d="M0 132V104l26-12 22 12v-10l24-10 24 10v14l30-8 26 10v-12l20-8 22 8v16l40 4 60 6 106 2v2z" fill="#6B7480"></path>
+  <g stroke="#3E4650" stroke-width="2" fill="none"><path d="M118 158V74M206 170V58M312 160V84"></path><path d="M118 80l24 62M206 64l30 86M312 90l-20 54" stroke-width="1"></path></g>
+  <g fill="#F4EFE6"><path d="M86 156h70l-10 14H98zM162 168h96l-14 18h-68zM284 158h62l-9 13h-44z"></path></g>
+  <g fill="#3E4650" opacity=".28"><path d="M98 174h48v3H98zM176 191h68v4h-68zM293 175h44v3h-44zM117 180h2v26h-2zM205 198h2v34h-2zM311 180h2v22h-2z"></path></g>
+</svg>
