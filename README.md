@@ -54,6 +54,4 @@ Questions and bug reports: [hello@papertie.app](mailto:hello@papertie.app)
 
 ## Copyright
 
-© 2026. All rights reserved. Papertie is closed source; this repository holds its website and its
-releases. The open-source software in the app and the typeface on the website are listed in
-[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+© 2026. All rights reserved.
