@@ -7,7 +7,7 @@ on one board. Coloured threads tie the ones that belong together. Beside the boa
 drag a card from its Sources onto the page and it becomes part of a book that remembers which note it
 came from.
 
-**Coming soon.** · [papertie.app](https://papertie.app)
+**[Download the latest version](https://github.com/dm807cam/papertie/releases/latest/download/Papertie.dmg)** · [papertie.app](https://papertie.app)
 
 ## Requirements
 
