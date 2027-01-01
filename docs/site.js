@@ -295,7 +295,7 @@ class Page {
     }
     ctx.globalAlpha = 1;
     if (this.countEl) {
-      const v = p > 0.985 ? '500,000' : Math.round(Math.exp(Math.log(2418) + (Math.log(500000) - Math.log(2418)) * e)).toLocaleString('en-GB');
+      const v = p > 0.985 ? '1,000,000' : Math.round(Math.exp(Math.log(2418) + (Math.log(1000000) - Math.log(2418)) * e)).toLocaleString('en-GB');
       if (this.countEl.textContent !== v) this.countEl.textContent = v;
     }
   }
